@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Configuration status="WARN">
+  <Appenders>
+    <Console name="CONSOLE">
+      <PatternLayout pattern="%d{HH:mm:ss.SSS} [%t] %-5level %logger{1} - %msg%n"/>
+    </Console>
+    <File name="FILE" fileName="logs/app.log">
+      <PatternLayout pattern="%d %-5level %logger - %msg%n%throwable"/>
+    </File>
+  </Appenders>
+  <Loggers>
+    <Logger name="logging" level="debug"/>
+    <Root level="info">
+      <AppenderRef ref="CONSOLE"/>
+      <AppenderRef ref="FILE"/>
+    </Root>
+  </Loggers>
+</Configuration>
